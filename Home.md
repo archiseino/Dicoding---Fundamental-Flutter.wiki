@@ -1,6 +1,3 @@
-Notes
----
-
 ## Page of Content
 - [Flutter UI]()
 - [State management]()
