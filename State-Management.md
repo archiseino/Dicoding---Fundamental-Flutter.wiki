@@ -74,11 +74,18 @@ Best Practices:
 - Use Provider.of(context, listen: false) when performing actions (e.g., submitting data) without needing to rebuild.
 - Use Consumer for better performance in large widget trees by limiting the rebuild scope to just the widget tree you wrap inside Consumer.
 
-
-
-
-
-
+## MultiProvider
+MultiProvider is used when you need to provide multiple providers (not just ChangeNotifierProvider but any provider type) to your widget tree. It simplifies the process of nesting multiple providers, avoiding deeply nested code.
+```dart
+MultiProvider(
+  providers: [
+    ChangeNotifierProvider(create: (context) => MyNotifier()),
+    ChangeNotifierProvider(create: (context) => AnotherNotifier()),
+  ],
+  child: MyWidget(),
+);
+```
+You can put this things inside the main screen of the app (such as HomeScreen), so the child widget can use `Consumer` or with `FutureBuilder` as per ref. [here](https://chatgpt.com/share/66e6d933-e75c-800c-a129-c1a44c588cdd)
 
 
 
