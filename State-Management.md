@@ -1,7 +1,7 @@
-Since the Flutter implement the Declarative UI paradigm, which means that the flutter will re-create and re-build it's own widget tree if there's exist a change in state (such as Displaying text). This way makes that the developer can focus in creating the best UI possible without need's to take care of the state management since the flutter is fast enough to rebuild the widget. For this context, we're going to use the `setState` and `Provider` to handle the state management.
+Since the Flutter implement the Declarative UI paradigm, which means that the flutter will re-create and re-build it's own widget tree if there's exist a change in state (such as Edit Text). For this context, we're going to use the `setState` and `Provider` to handle the state management.
 
 ## SetState
-The implementation of the setState are probably similar with the State in the `Jetpack Compose` where you probably will put the state on the parent root, so there's one source of state that can be shared across it's children's widget. This is pain to understand, but basically in the `StatefulWidget`, you want to have some things to consider.
+The implementation of the setState are probably similar with the State in the `Jetpack Compose` where you probably will put the state on the parent root (`State hoisting`), so there's one source of state that can be shared across it's children's widget. This is pain to understand, but basically in the `StatefulWidget`, you want to have some things to consider.
 
 - StatefulWidget Class (Immutable Data):
 Store any static, immutable data that won't change during the widget’s lifecycle (e.g., String id, int userId, configuration values).
