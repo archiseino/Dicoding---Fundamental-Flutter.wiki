@@ -1,1 +1,15 @@
-Welcome to the Dicoding---Fundamental-Flutter wiki!
+Notes
+---
+
+## Page of Content
+- [Flutter UI]()
+- [State management]()
+- [Internet Service]()
+- [Background and Scheduling]()
+- [Local Database]()
+- [Testing]()
+
+## List of Documentation
+- [Flutter]()
+- [Pub.dev]()
+
