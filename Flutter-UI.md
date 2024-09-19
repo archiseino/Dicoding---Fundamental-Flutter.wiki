@@ -21,7 +21,7 @@ onPressed: () {
    Navigator.pushNamed(context, "/secondScreen");
 }
 ```
-Find out about `Navigation` and `Routing` [here](https://docs.flutter.dev/ui/navigation) 
+Find out about `Navigation` and `Routing` [here](https://docs.flutter.dev/ui/navigation). You probably wondering what's the diff between `push` and `pushNamed`, here's the [answer](https://stackoverflow.com/questions/60463022/navigator-push-vs-navigator-pushnamed-when-passing-data-to-screen)
 
 ## Layout and Container
 Basically a `Widget` will have it's constraint between the widget and the surrounding parents, this can be the `height` and `width` relative to its parent. One such example is that the usage of the `Column`, `Row` and `ContainerBox` as the parent / base for the widget below. Normally, you would put a `Container` inside some `Expandable` or `Flexible` widget so there's no overflow of the widget.
